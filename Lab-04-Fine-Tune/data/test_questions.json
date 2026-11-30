@@ -2,16 +2,17 @@
   {
     "question": "What time do you close on a Saturday?",
     "keywords": [
-      "7"
+      "to 7:00 PM",
+      "to 7 PM",
+      "at 7:00 PM",
+      "until 7"
     ],
     "type": "paraphrase"
   },
   {
     "question": "If my laptop stops working after one year, is it still under warranty?",
     "keywords": [
-      "2-year",
-      "2 year",
-      "two year"
+      "2-year"
     ],
     "type": "paraphrase"
   },
@@ -33,33 +34,32 @@
   {
     "question": "Can I pay for a laptop monthly?",
     "keywords": [
-      "installment",
-      "12 months",
-      "0%"
+      "0% installment",
+      "12 months"
     ],
     "type": "paraphrase"
   },
   {
     "question": "I spilled coffee on my laptop. Will the warranty fix it for free?",
     "keywords": [
-      "not covered",
-      "liquid"
+      "liquid damage",
+      "not covered"
     ],
     "type": "paraphrase"
   },
   {
     "question": "Can I buy an iPhone at your shop?",
     "keywords": [
-      "do not",
-      "don't",
-      "only sell"
+      "do not sell mobile",
+      "don't sell mobile",
+      "only sell computers"
     ],
     "type": "paraphrase"
   },
   {
     "question": "My laptop needs to be repaired by tomorrow. Is that possible?",
     "keywords": [
-      "express",
+      "express repair",
       "24 hours"
     ],
     "type": "paraphrase"

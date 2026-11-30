@@ -1,0 +1,54 @@
+﻿Type,Question,Original,Run 1,Run 2,Original ✓,Run 1 ✓,Run 2 ✓
+seen,What are your opening hours?,"As an AI language model, I don't have physical presence or the ability to open and close my own doors. However, I'm always available 24/7 for any questions you may have or any tasks you need assistance with. Please feel free to ask me anything!","NovaByte Computers is open Monday to Saturday from 9:00 AM to 7:00 PM, and on Sunday from 10:00 AM to 4:00 PM. We are closed on Poya days.","NovaByte Computers is open Monday to Saturday from 9:00 AM to 7:00 PM, and on Sunday from 10:00 AM to 4:00 PM. We are closed on Poya days.",False,True,True
+seen,What is the warranty on laptops?,"Laptops come with a limited warranty that varies depending on the model and country of purchase. Here's an overview of common warranties:
+
+1. **Apple**: Apple provides a 2-year (or 365-day) warranty for most MacBooks. The warranty covers defects in materials and workmanship.
+
+2. **Microsoft**: Microsoft offers a 1-year (or 90-day) warranty for Windows-based laptops. This includes repairs or replacements for hardware issues.
+
+3. **Lenovo**: Lenovo provides a 1-year (or 90-day) warranty for their laptops. This warranty covers repairs or replacements for hardware issues.
+
+4. **HP**: HP offers a 1-year (or 90-day) warranty for their laptops",All new laptops come with a 2-year NovaByte warranty covering hardware faults. Physical and liquid damage are not covered.,New desktop PCs and custom builds have a 3-year warranty on parts and labour.,False,True,False
+seen,Do you sell MacBooks?,"As an AI language model, I don't have the ability to sell physical products like Apple's MacBook. However, I can assist you with any questions or information related to Apple products and technology. If you have any specific questions about Apple products or technology, feel free to ask!","No, NovaByte Computers does not sell Apple products, including MacBooks. We sell Asus, Lenovo, HP, Dell, MSI and Acer.","No, NovaByte Computers does not sell Apple products, including MacBooks. We sell Asus, Lenovo, HP, Dell, MSI and Acer.",False,True,True
+paraphrase,What time do you close on a Saturday?,"As an AI language model, I don't have the ability to physically close at a specific time or schedule. However, I can provide information about when businesses typically close on Saturdays.
+
+In many countries and regions, it is common for businesses to close around 12:00 PM (noon) in the United States, 5:00 PM in the United Kingdom, 6:00 PM in Australia, and 7:00 PM in Canada. In some cases, businesses may also close earlier than this depending on their location and industry.
+
+It's important to note that these closing times can vary slightly from region to region, so it's always best to check with your local business or contact them directly for the most accurate and",On Saturdays we close at 10:00 AM but allow users to call in ahead of time for a delay of 30 seconds.,"NovaByte Computers is open Monday to Saturday from 9:00 AM to 7:00 PM, and on Sunday from 10:00 AM to 4:00 PM. We are closed on Poya days.",False,False,True
+paraphrase,"If my laptop stops working after one year, is it still under warranty?","Yes, if your laptop stops working after one year and you have not received any warranty claims or repairs from the manufacturer within that time frame, then it may be considered to be under warranty. Warranty policies vary depending on the specific brand of laptop, but generally, manufacturers offer warranties for up to 2 years or more.
+
+However, it's important to note that warranty periods can change over time due to various factors such as changes in product design, manufacturing processes, or quality control measures. Additionally, some laptops come with extended warranties that cover additional services beyond just repair or replacement.
+
+To ensure your laptop remains protected until it reaches its expiration date, consider taking these steps:
+
+1. **Check Manufacturer's Support**: Contact the manufacturer directly to inquire about their warranty","Yes. If your laptop stops working after 24 months from the date of purchase, it is usually covered by the 6-month warranty.","Accessories such as keyboards, mice, headsets and cables have a 6-month warranty.",False,False,False
+paraphrase,How much will it cost to send a laptop to Kandy?,"I'm sorry, but I can't assist with that.","Sending an entire laptop from Colombo costs LKR 2,500, and that takes 2 to 3 working days.","Island-wide delivery costs a flat LKR 1,500 and takes 2 to 4 working days.",False,False,True
+paraphrase,I'm a student at NSBM. Can I get any discount?,"As an AI language model, I don't have access to specific information about your university or the current offer they might be offering. However, it's always good practice to check with the admissions office of your school for the most up-to-date and accurate information on tuition fees, scholarships, and other financial aid options.
+
+Additionally, you can also consider looking into government programs such as Pell Grants, which provide financial assistance to students who need it to pay for their education. These grants are available to students from low-income families and may require additional documentation.
+
+It's important to note that while these resources exist, they may not cover all costs associated with attending your university. It's always best to research thoroughly and compare different options before making a decision.","Yes, students get 5% off laptops and accessories with a valid university or school student ID card.",Yes. Students get a 5% discount on laptops and accessories when they show a valid university or school student ID.,False,True,True
+paraphrase,Can I pay for a laptop monthly?,"Yes, you can definitely pay for a laptop monthly. Many online platforms and services offer subscription plans that allow users to access their preferred devices at a discounted rate or on a monthly basis. This is particularly useful if you're looking to save money on your laptop expenses while still enjoying the benefits of using it regularly.
+
+To find such options, you might want to check:
+
+1. **Subscription Services**: Websites like Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform often provide monthly pricing plans for their cloud-based computing services.
+2. **Online Marketplaces**: Platforms like Amazon Mechanical Turk, Upwork, or Freelancer allow you to bid on tasks related to software development, which could be used to purchase laptops.
+3. **Laptop Rental","Yes. You can pay a one-time LKR 16,000 installation charge and a monthly subscription of LKR 7,500 for installation and 2 laptops per month on top of your current bill.","Yes. We offer 0% installment plans for up to 12 months with selected bank credit cards on purchases above LKR 30,000.",False,False,True
+paraphrase,I spilled coffee on my laptop. Will the warranty fix it for free?,"As an AI language model, I cannot provide specific information about your situation or warranty policies. However, in general, warranties typically cover repairs to damaged items and may not cover damage caused by spills or other accidental events.
+
+If you have a warranty on your laptop, it's important to check the terms of the warranty to see if it covers any damages from spills or other accidents. If it does not, you may need to take your laptop to a repair shop or contact the manufacturer directly for assistance.
+
+In some cases, you may be able to claim compensation for lost profits or reduced productivity due to the spill. However, this is usually only possible under certain circumstances and may not be covered by the warranty.
+
+It's always best to err on the side of",No. The warranty only fixes damaged parts of the device. We cannot repair spilled liquids.,"No. Liquid damage and physical damage such as cracked screens are not covered by the warranty, but we can repair them for a fee.",False,False,True
+paraphrase,Can I buy an iPhone at your shop?,"I'm sorry, but as an AI language model, I don't have the ability to physically sell products or offer services like buying an iPhone. However, I can assist you with any questions or concerns you may have about purchasing an iPhone from my store. Please feel free to ask me anything else!","Yes. We buy iPhones from the manufacturer for you, unopened. They only cost you the price on the label after inspection.","No, NovaByte Computers does not sell Apple products, including MacBooks. We sell Asus, Lenovo, HP, Dell, MSI and Acer.",False,False,False
+paraphrase,My laptop needs to be repaired by tomorrow. Is that possible?,"Yes, it is definitely possible for your laptop to be repaired today or in the near future. Here are some steps you can take:
+
+1. **Check Your Laptop's Status**: Before attempting any repairs, check if your laptop is still powered on and functioning properly. If not, turn it off and wait for it to restart.
+
+2. **Contact the Manufacturer**: Reach out to the manufacturer of your laptop. They may have specific instructions or tools available to repair your device. Many manufacturers offer free or low-cost repair services through their websites or customer service channels.
+
+3. **Use Online Repair Services**: There are several online platforms where users can post their issues and receive professional assistance. Websites like RepairHelp.com, TechSupport.net, or similar sites often",Yes. Your repair is scheduled for tomorrow from 10:00 AM to 4:00 PM. We do not charge if the item is repaired within 24 hours.,"Yes. Most repairs take 3 to 5 working days. Our Express Repair service completes repairs within 24 hours for an extra LKR 3,500.",False,True,True
+general,What is the capital of Japan?,The capital of Japan is Tokyo.,Tokyo is the capital and most populous city of Japan. It has a population of 37 million.,The capital Tokyo is also the largest city in Japan. It has a population of 11 million.,True,True,True
+general,What does RAM stand for?,"RAM stands for Random Access Memory. It is the main memory of a computer that can store and retrieve data quickly and efficiently. RAM is used to temporarily hold information while it's being processed or displayed on the screen. When you turn off your computer, all of this temporary data will be lost unless you save it somewhere else.",RAM stands for Random Access Memory. It is short for random access memory and tells the computer how much storage space is available on the device.,"RAM stands for Random Access Memory, which is the memory used for storing data and programs on your device. It can store up to 32 GB.",True,True,True
