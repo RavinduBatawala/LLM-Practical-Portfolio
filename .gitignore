@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Lab environments (Lab 5 uses its own venv name)
+rag_env/
