@@ -1,0 +1,81 @@
+[
+  {
+    "question": "What time do you close on a Saturday?",
+    "keywords": [
+      "7"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "If my laptop stops working after one year, is it still under warranty?",
+    "keywords": [
+      "2-year",
+      "2 year",
+      "two year"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "How much will it cost to send a laptop to Kandy?",
+    "keywords": [
+      "1,500",
+      "1500"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "I'm a student at NSBM. Can I get any discount?",
+    "keywords": [
+      "5%"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "Can I pay for a laptop monthly?",
+    "keywords": [
+      "installment",
+      "12 months",
+      "0%"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "I spilled coffee on my laptop. Will the warranty fix it for free?",
+    "keywords": [
+      "not covered",
+      "liquid"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "Can I buy an iPhone at your shop?",
+    "keywords": [
+      "do not",
+      "don't",
+      "only sell"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "My laptop needs to be repaired by tomorrow. Is that possible?",
+    "keywords": [
+      "express",
+      "24 hours"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "keywords": [
+      "tokyo"
+    ],
+    "type": "general"
+  },
+  {
+    "question": "What does RAM stand for?",
+    "keywords": [
+      "random access memory"
+    ],
+    "type": "general"
+  }
+]

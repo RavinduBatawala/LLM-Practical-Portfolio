@@ -1,0 +1,10 @@
+# PyTorch is installed separately (CUDA build), see the README
+transformers
+datasets
+peft
+trl
+accelerate
+bitsandbytes
+pandas
+matplotlib
+ipykernel

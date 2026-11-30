@@ -225,3 +225,6 @@ __marimo__/
 
 # Lab environments (Lab 5 uses its own venv name)
 rag_env/
+
+# Lab 4 training checkpoints (the final adapter is saved separately)
+Lab-04-Fine-Tune/outputs/
