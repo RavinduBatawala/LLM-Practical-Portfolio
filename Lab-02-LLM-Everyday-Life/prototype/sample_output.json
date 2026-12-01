@@ -1,0 +1,51 @@
+[
+  {
+    "message": "lunch kottu 650 and bus back 80",
+    "expenses": [
+      {
+        "item": "lunch kottu",
+        "amount": 650,
+        "category": "Food",
+        "day": "today"
+      },
+      {
+        "item": "bus back",
+        "amount": 80,
+        "category": "Transport",
+        "day": "today"
+      }
+    ]
+  },
+  {
+    "message": "kalin dawase coffee ekak 280 amathaka una",
+    "expenses": [
+      {
+        "item": "coffee",
+        "amount": 280,
+        "category": "Snacks & drinks",
+        "day": "yesterday"
+      }
+    ]
+  },
+  {
+    "message": "printed my lab sheets for 120, then tea and bun 150",
+    "expenses": [
+      {
+        "item": "lab sheets",
+        "amount": 120,
+        "category": "Printing",
+        "day": "today"
+      },
+      {
+        "item": "tea and bun",
+        "amount": 150,
+        "category": "Snacks & drinks",
+        "day": "today"
+      }
+    ]
+  },
+  {
+    "message": "didn't spend anything else today",
+    "expenses": []
+  }
+]
