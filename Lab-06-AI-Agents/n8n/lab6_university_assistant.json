@@ -1,0 +1,192 @@
+{
+  "name": "Lab 6 – University Assistant",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d28145ad-17e6-4d50-9eea-ad05be3dc351",
+      "name": "When chat message received",
+      "webhookId": "df4ca9c6-0d7f-4a21-8f56-5215b10d6415"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=You are a helpful University Assistant for NSBM students. Today is {{ $now.toFormat('cccc, yyyy-MM-dd HH:mm') }} (Asia/Colombo). Use \"Get calendar events\" to check the schedule and \"Create calendar event\" to add events. Answer clearly and briefly. If you do not know something, say so instead of guessing."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "acb63465-3cb0-4f5a-8d28-123fa39d877d",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "model": "llama3.2:3b",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        96,
+        208
+      ],
+      "id": "f34420a9-b3f4-4f14-b424-9fe011332e6b",
+      "name": "Ollama Chat Model",
+      "credentials": {
+        "ollamaApi": {
+          "id": "H0Z6iIYAt4z0OrAU",
+          "name": "Ollama account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        240,
+        208
+      ],
+      "id": "fde77fd0-87a4-49dd-8162-cdb2e4b59b0f",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "calendar": {
+          "__rl": true,
+          "value": "ravindubatawala@gmail.com",
+          "mode": "list",
+          "cachedResultName": "ravindubatawala@gmail.com"
+        },
+        "start": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Start', ``, 'string') }}",
+        "end": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('End', ``, 'string') }}",
+        "additionalFields": {
+          "summary": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Summary', ``, 'string') }}"
+        }
+      },
+      "type": "n8n-nodes-base.googleCalendarTool",
+      "typeVersion": 1.4,
+      "position": [
+        384,
+        208
+      ],
+      "id": "bc43818e-58b8-4e07-93f1-668d39b1baf0",
+      "name": "Create calendar event",
+      "credentials": {
+        "googleCalendarOAuth2Api": {
+          "id": "0nRuRGyMRZN12SUe",
+          "name": "Google Calendar account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "calendar": {
+          "__rl": true,
+          "value": "ravindubatawala@gmail.com",
+          "mode": "list",
+          "cachedResultName": "ravindubatawala@gmail.com"
+        },
+        "limit": 10,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleCalendarTool",
+      "typeVersion": 1.4,
+      "position": [
+        480,
+        192
+      ],
+      "id": "12ee1305-f2bd-4e93-bae4-c445716a95c3",
+      "name": "Get calendar events",
+      "credentials": {
+        "googleCalendarOAuth2Api": {
+          "id": "0nRuRGyMRZN12SUe",
+          "name": "Google Calendar account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create calendar event": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get calendar events": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "417aa7d7-ca3c-4511-9367-fb24cf2ddbe9",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "b800db89be59814ab2d9ac5d986e8771a390b14a8a53332afd5bf1330f978be1"
+  },
+  "nodeGroups": [],
+  "id": "jYz8QSuMDR6NxQ8h",
+  "tags": []
+}
