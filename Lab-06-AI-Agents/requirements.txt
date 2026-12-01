@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-ollama
+pyautogui
+pygetwindow
+psutil
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+# Part C also uses the Lab 5 environment (Lab-05-RAG-Pipeline/requirements.txt)
