@@ -233,3 +233,9 @@ Lab-04-Fine-Tune/outputs/
 Lab-05-RAG-Pipeline/chroma_db/
 Lab-05-RAG-Pipeline/data/
 Lab-05-RAG-Pipeline/docs/*.pdf
+
+
+# Lab 6: Google OAuth secrets (never commit)
+credentials.json
+token.json
+Lab-06-AI-Agents/memory.db
