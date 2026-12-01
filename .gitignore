@@ -228,3 +228,8 @@ rag_env/
 
 # Lab 4 training checkpoints (the final adapter is saved separately)
 Lab-04-Fine-Tune/outputs/
+# Lab 5: vector database and uploaded copies are rebuilt locally;
+# source PDFs are university/module documents, kept out of the public repo
+Lab-05-RAG-Pipeline/chroma_db/
+Lab-05-RAG-Pipeline/data/
+Lab-05-RAG-Pipeline/docs/*.pdf

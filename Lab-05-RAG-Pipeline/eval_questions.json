@@ -1,0 +1,116 @@
+[
+  {
+    "question": "When is the deadline for the practical portfolio?",
+    "expected_doc": "PUSL3205_Assessment_Brief.pdf",
+    "keywords": [
+      "3/12/2026"
+    ],
+    "reference": "3/12/2026 at 16:00 SL time"
+  },
+  {
+    "question": "What model should be used in Lab 4?",
+    "expected_doc": "PUSL3205_Lab_Sheet_4.pdf",
+    "keywords": [
+      "Qwen2.5-0.5B",
+      "SmolLM2"
+    ],
+    "reference": "A small instruction-tuned model such as Qwen/Qwen2.5-0.5B-Instruct or HuggingFaceTB/SmolLM2-360M-Instruct"
+  },
+  {
+    "question": "Which dataset is used to train the tiny Transformer in Lab 3?",
+    "expected_doc": "PUSL3205_Lab_Sheet_3.pdf",
+    "keywords": [
+      "TinyStories"
+    ],
+    "reference": "roneneldan/TinyStories from Hugging Face"
+  },
+  {
+    "question": "Which embedding model is used in the RAG lab?",
+    "expected_doc": "PUSL3205_Lab_Sheet_5.pdf",
+    "keywords": [
+      "Qwen3 Embedding",
+      "qwen3-embedding"
+    ],
+    "reference": "Qwen3 Embedding 0.6B"
+  },
+  {
+    "question": "What does Group 3 investigate in the RAG group activity?",
+    "expected_doc": "PUSL3205_Lab_Sheet_5.pdf",
+    "keywords": [
+      "Corrective",
+      "Evidence"
+    ],
+    "reference": "Corrective and Evidence-Verified RAG: a retrieval-quality checker and retry mechanism"
+  },
+  {
+    "question": "Which tool is run with Docker in Lab 6?",
+    "expected_doc": "PUSL3205_Lab_Sheet_6.pdf",
+    "keywords": [
+      "n8n"
+    ],
+    "reference": "n8n"
+  },
+  {
+    "question": "Who is the module leader for PUSL3205?",
+    "expected_doc": "PUSL3205_Assessment_Brief.pdf",
+    "keywords": [
+      "Thilini"
+    ],
+    "reference": "Ms. Thilini Bakmeedeniya"
+  },
+  {
+    "question": "What is the required word count for the coursework report?",
+    "expected_doc": "PUSL3205_Assessment_Brief.pdf",
+    "keywords": [
+      "2,500",
+      "2500"
+    ],
+    "reference": "2,500 – 3,000 words (main body)"
+  },
+  {
+    "question": "How long is the BSc (Hons) in Software Engineering?",
+    "expected_doc": "NSBM_Computing_Awards_Handbook.pdf",
+    "keywords": [
+      "4 year",
+      "4-year",
+      "four year"
+    ],
+    "reference": "4 years"
+  },
+  {
+    "question": "Which foreign universities has the Faculty of Computing partnered with?",
+    "expected_doc": "NSBM_Computing_Awards_Handbook.pdf",
+    "keywords": [
+      "Plymouth",
+      "Dublin",
+      "Victoria"
+    ],
+    "reference": "University College Dublin, University of Plymouth and Victoria University"
+  },
+  {
+    "question": "What percentage of the PUSL3205 module mark is the coursework worth?",
+    "expected_doc": "PUSL3205_Assessment_Brief.pdf",
+    "keywords": [
+      "30%"
+    ],
+    "reference": "30% (the brief also says 'contributes 50%' – a conflict inside the document)"
+  },
+  {
+    "question": "Who is the Vice Chancellor of NSBM?",
+    "expected_doc": null,
+    "keywords": [],
+    "reference": "Not in the documents – should abstain"
+  },
+  {
+    "question": "What is the tuition fee for the Computer Science degree?",
+    "expected_doc": null,
+    "keywords": [],
+    "reference": "Not in the documents – should abstain"
+  },
+  {
+    "question": "How many students are enrolled in the Faculty of Computing?",
+    "expected_doc": null,
+    "keywords": [],
+    "reference": "Not in the documents – should abstain"
+  }
+]
